@@ -8,3 +8,8 @@ dependencies = [
     "dotenv>=0.9.9",
     "requests>=2.34.2",
 ]
+
+# This curated list uses Python tooling but does not distribute Python modules.
+[tool.setuptools]
+packages = []
+py-modules = []
